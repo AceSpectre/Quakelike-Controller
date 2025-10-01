@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ProceduralCurve" load_steps=3 format=3 uid="uid://wkngmsk4yxqk"]
+
+[ext_resource type="Script" path="res://UnoriginalController/ProceduralCurve.gd" id="1_2vd23"]
+
+[sub_resource type="Curve" id="Curve_yt3cq"]
+min_value = -1.0
+_data = [Vector2(0, 0), 0.0, 0.0, 0, 0, Vector2(0.0879121, 1), 0.0, 0.0, 0, 0, Vector2(0.568421, -0.340659), 0.0, 0.0, 0, 0, Vector2(1, 1.49012e-08), 0.0, 0.0, 0, 0]
+point_count = 4
+
+[resource]
+script = ExtResource("1_2vd23")
+curve = SubResource("Curve_yt3cq")
+length = 0.8
